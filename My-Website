@@ -1,0 +1,973 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patna Group of College | Admissions</title>
+
+  <meta name="description" content="Explore BCA, MCA, MBA, Nursing and Medical Lab Technology courses at Patna Group of College. Enquire about admissions today.">
+
+  <style>
+    :root {
+      --navy: #0b2d62;
+      --blue: #164b9b;
+      --orange: #f47b13;
+      --light: #f4f8ff;
+      --text: #18345d;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1150px, 92%);
+      margin: auto;
+    }
+
+    /* Top contact bar */
+
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 10px 0;
+      font-size: 14px;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* Header */
+
+    header {
+      background: white;
+      box-shadow: 0 3px 15px #0000000d;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      min-height: 95px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      font-weight: bold;
+      border: 4px solid #ffb15b;
+    }
+
+    .brand h1 {
+      font-size: 23px;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+
+    .brand p {
+      color: var(--orange);
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+    }
+
+    .menu-btn {
+      display: none;
+      border: none;
+      background: none;
+      font-size: 30px;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* Buttons */
+
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      border-radius: 30px;
+      background: var(--orange);
+      color: white;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      background: #d96300;
+      transform: translateY(-2px);
+    }
+
+    .btn-blue {
+      background: var(--navy);
+    }
+
+    .btn-blue:hover {
+      background: var(--blue);
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg,
+          rgba(244,248,255,0.98) 0%,
+          rgba(244,248,255,0.88) 45%,
+          rgba(244,248,255,0.12) 100%),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+    }
+
+    .hero-content {
+      max-width: 600px;
+      padding: 65px 0;
+    }
+
+    .hero .tag {
+      display: inline-block;
+      color: var(--blue);
+      background: #e2edff;
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: clamp(38px, 5vw, 65px);
+      line-height: 1.08;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .hero h2 span {
+      color: var(--orange);
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 28px;
+    }
+
+    /* Courses */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .section-title p {
+      color: #64748b;
+      margin-top: 8px;
+    }
+
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .course-card {
+      padding: 28px 22px;
+      border: 1px solid #e8eef8;
+      border-radius: 18px;
+      background: white;
+      box-shadow: 0 8px 25px #0b2d6210;
+      transition: 0.25s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px #0b2d6220;
+    }
+
+    .course-icon {
+      width: 65px;
+      height: 65px;
+      display: grid;
+      place-items: center;
+      background: #eaf2ff;
+      border-radius: 16px;
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .course-card h3 {
+      color: var(--navy);
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .course-card p {
+      color: #64748b;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .course-card a {
+      color: var(--orange);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* Why choose us */
+
+    .why {
+      background: var(--navy);
+      color: white;
+    }
+
+    .why .section-title h2 {
+      color: white;
+    }
+
+    .why .section-title p {
+      color: #cbdcf7;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      text-align: center;
+    }
+
+    .benefit {
+      padding: 20px 10px;
+    }
+
+    .benefit .icon {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    .benefit h3 {
+      font-size: 17px;
+    }
+
+    /* Admission CTA */
+
+    .admission {
+      background: var(--light);
+      text-align: center;
+    }
+
+    .admission h2 {
+      color: var(--navy);
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .admission p {
+      color: #64748b;
+      margin-bottom: 25px;
+    }
+
+    /* Enquiry form */
+
+    .enquiry-box {
+      max-width: 650px;
+      margin: 35px auto 0;
+      padding: 30px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px #0b2d6210;
+      text-align: left;
+    }
+
+    .enquiry-box h3 {
+      color: var(--navy);
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #dce4f0;
+      border-radius: 10px;
+      font: inherit;
+      background: white;
+      margin-bottom: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #071d40;
+      color: white;
+      padding: 45px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 35px;
+    }
+
+    footer h3 {
+      margin-bottom: 15px;
+    }
+
+    footer p, footer a {
+      color: #cbd5e1;
+      font-size: 14px;
+      display: block;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+
+    .copyright {
+      border-top: 1px solid #ffffff20;
+      margin-top: 30px;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    /* Mobile bottom navigation */
+
+    .mobile-bottom {
+      display: none;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 850px) {
+      nav {
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero {
+        min-height: 430px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding-bottom: 70px;
+      }
+
+      .container {
+        width: 90%;
+      }
+
+      .topbar {
+        font-size: 11px;
+        padding: 8px 0;
+      }
+
+      .topbar .container {
+        justify-content: center;
+        gap: 5px 15px;
+      }
+
+      .navbar {
+        min-height: 75px;
+      }
+
+      .logo {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
+        border-width: 3px;
+      }
+
+      .brand h1 {
+        font-size: 16px;
+      }
+
+      .brand p {
+        font-size: 10px;
+        letter-spacing: 1px;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        box-shadow: 0 10px 20px #00000012;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      nav a {
+        font-size: 15px;
+        padding: 5px 0;
+      }
+
+      .hero {
+        min-height: 490px;
+        background:
+          linear-gradient(180deg,
+            rgba(244,248,255,0.97) 0%,
+            rgba(244,248,255,0.88) 45%,
+            rgba(244,248,255,0.25) 100%),
+          url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=85")
+          center/cover;
+        align-items: flex-start;
+      }
+
+      .hero-content {
+        padding: 50px 0;
+      }
+
+      .hero h2 {
+        font-size: 42px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      section {
+        padding: 50px 0;
+      }
+
+      .section-title h2 {
+        font-size: 30px;
+      }
+
+      .section-title p {
+        font-size: 14px;
+      }
+
+      .course-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .course-card {
+        padding: 20px 14px;
+        border-radius: 14px;
+      }
+
+      .course-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+        margin-bottom: 12px;
+      }
+
+      .course-card h3 {
+        font-size: 17px;
+      }
+
+      .course-card p {
+        font-size: 12px;
+      }
+
+      .course-card a {
+        font-size: 12px;
+      }
+
+      .benefits {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .benefit h3 {
+        font-size: 14px;
+      }
+
+      .admission h2 {
+        font-size: 28px;
+      }
+
+      .enquiry-box {
+        padding: 22px 17px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .mobile-bottom {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0 -5px 20px #00000012;
+        z-index: 200;
+        justify-content: space-around;
+        padding: 10px 4px 8px;
+      }
+
+      .mobile-bottom a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 11px;
+        color: var(--navy);
+        gap: 2px;
+      }
+
+      .mobile-bottom span {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Contact Bar -->
+  <div class="topbar">
+    <div class="container">
+      <a href="mailto:patnagroupofcollege@gmail.com">
+        ✉ patnagroupofcollege@gmail.com
+      </a>
+
+      <a href="tel:+918406885581">
+        ☎ +91 84068 85581
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+
+      <a href="#home" class="brand">
+        <div class="logo">PGC</div>
+        <div>
+          <h1>PATNA GROUP<br>OF COLLEGE</h1>
+          <p>LEARN • GROW • EXCEL</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation menu">☰</button>
+
+      <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About Us</a>
+        <a href="#admission">Admissions</a>
+        <a href="#contact">Contact</a>
+        <a href="#admission" class="btn">Apply Now</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+
+        <span class="tag">ADMISSIONS ENQUIRY OPEN</span>
+
+        <h2>
+          Your Career<br>
+          <span>Our Priority</span>
+        </h2>
+
+        <p>
+          Quality Education. Bright Future.<br>
+          Build your career with Patna Group of College.
+        </p>
+
+        <a href="#admission" class="btn btn-blue">
+          Apply Now →
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Our Courses</h2>
+        <p>Build a successful career with us</p>
+      </div>
+
+      <div class="course-grid">
+
+        <div class="course-card">
+          <div class="course-icon">💻</div>
+          <h3>BCA</h3>
+          <p>Bachelor of Computer Applications</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🎓</div>
+          <h3>MCA</h3>
+          <p>Master of Computer Applications</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">📈</div>
+          <h3>MBA</h3>
+          <p>Master of Business Administration</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🩺</div>
+          <h3>B.Sc Nursing</h3>
+          <p>Bachelor of Science in Nursing</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">⚕️</div>
+          <h3>GNM</h3>
+          <p>General Nursing and Midwifery</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">👩‍⚕️</div>
+          <h3>ANM</h3>
+          <p>Auxiliary Nurse and Midwifery</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🔬</div>
+          <h3>DMLT</h3>
+          <p>Diploma in Medical Laboratory Technology</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🧪</div>
+          <h3>BMLT</h3>
+          <p>Bachelor in Medical Laboratory Technology</p>
+          <a href="#admission">Enquire Now →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Why Choose Us -->
+  <section class="why" id="about">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Why Choose Patna Group of College?</h2>
+        <p>Learn today. Lead tomorrow.</p>
+      </div>
+
+      <div class="benefits">
+
+        <div class="benefit">
+          <div class="icon">🏅</div>
+          <h3>Experienced Faculty</h3>
+        </div>
+
+        <div class="benefit">
+          <div class="icon">📚</div>
+          <h3>Learning Environment</h3>
+        </div>
+
+        <div class="benefit">
+          <div class="icon">🤝</div>
+          <h3>Student Support</h3>
+        </div>
+
+        <div class="benefit">
+          <div class="icon">🚀</div>
+          <h3>Career Opportunities</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Section -->
+  <section class="admission" id="admission">
+    <div class="container">
+
+      <h2>Start Your Journey Today</h2>
+
+      <p>
+        Take the next step towards a successful career.
+        Enquire about your preferred course.
+      </p>
+
+      <div class="enquiry-box">
+
+        <h3>Admission Enquiry</h3>
+
+        <form id="enquiryForm">
+
+          <div class="form-grid">
+            <input type="text" id="studentName"
+              placeholder="Student Name" required>
+
+            <input type="tel" id="studentPhone"
+              placeholder="Mobile Number" pattern="[0-9]{10}"
+              maxlength="10" required>
+          </div>
+
+          <input type="email" id="studentEmail"
+            placeholder="Email Address">
+
+          <select id="course" required>
+            <option value="">Select Your Course</option>
+            <option>BCA</option>
+            <option>MCA</option>
+            <option>MBA</option>
+            <option>B.Sc Nursing</option>
+            <option>GNM</option>
+            <option>ANM</option>
+            <option>DMLT</option>
+            <option>BMLT</option>
+          </select>
+
+          <textarea id="message"
+            placeholder="Your message (optional)"></textarea>
+
+          <button type="submit" class="btn btn-blue">
+            Submit Enquiry →
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <h3>Patna Group of College</h3>
+          <p>
+            Learn • Grow • Excel
+          </p>
+          <p>
+            Your destination for academic learning
+            and career development.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#home">Home</a>
+          <a href="#courses">Our Courses</a>
+          <a href="#about">About Us</a>
+          <a href="#admission">Admission Enquiry</a>
+        </div>
+
+        <div>
+          <h3>Contact Us</h3>
+          <a href="tel:+918406885581">
+            +91 84068 85581
+          </a>
+          <a href="mailto:patnagroupofcollege@gmail.com">
+            patnagroupofcollege@gmail.com
+          </a>
+          <p>Patna, Bihar, India</p>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        © 2026 Patna Group of College.
+        All Rights Reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <div class="mobile-bottom">
+    <a href="#home">
+      <span>⌂</span>
+      Home
+    </a>
+
+    <a href="#courses">
+      <span>🎓</span>
+      Courses
+    </a>
+
+    <a href="#about">
+      <span>ⓘ</span>
+      About
+    </a>
+
+    <a href="#contact">
+      <span>☎</span>
+      Contact
+    </a>
+  </div>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", function () {
+      navMenu.classList.toggle("active");
+
+      menuBtn.textContent =
+        navMenu.classList.contains("active") ? "✕" : "☰";
+    });
+
+    // Close menu after clicking a navigation link
+    document.querySelectorAll("#navMenu a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navMenu.classList.remove("active");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // Admission enquiry email
+    document.getElementById("enquiryForm")
+      .addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const name =
+          document.getElementById("studentName").value;
+
+        const phone =
+          document.getElementById("studentPhone").value;
+
+        const email =
+          document.getElementById("studentEmail").value;
+
+        const course =
+          document.getElementById("course").value;
+
+        const message =
+          document.getElementById("message").value;
+
+        const subject =
+          encodeURIComponent("Admission Enquiry - " + course);
+
+        const body = encodeURIComponent(
+          "Student Name: " + name + "\n" +
+          "Mobile: " + phone + "\n" +
+          "Email: " + email + "\n" +
+          "Course: " + course + "\n" +
+          "Message: " + message
+        );
+
+        window.location.href =
+          "mailto:patnagroupofcollege@gmail.com" +
+          "?subject=" + subject +
+          "&body=" + body;
+      });
+  </script>
+
+</body>
+</html>
